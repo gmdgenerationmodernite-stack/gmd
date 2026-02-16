@@ -46,12 +46,12 @@ const VCF = `BEGIN:VCARD
 VERSION:3.0
 N:Prenom;Nom;;;
 FN:Nom Prénom
-ORG:SOLIDIAGUI GROUPE
+ORG:Group GMD
 TITLE:Fonction / Métier
-TEL;TYPE=CELL:+224621553315
-EMAIL:herman@solidiagui.com
-ADR;TYPE=WORK:Madina Corniche Sud, Conakry, Guinée
-URL:https://solidiagui.com
+TEL;TYPE=CELL:+224612282644
+EMAIL:directoiredecampagne@gmail.com
+ADR;TYPE=WORK:Kaloum Conakry, Conakry, Guinée
+URL:#
 END:VCARD`;
 
 function downloadVCF(){
@@ -64,7 +64,7 @@ function downloadVCF(){
 
 function shareCard(){
   if (navigator.share){
-    navigator.share({ title:'SOLIDIAGUI GROUPE', text:'Carte de visite numérique', url:window.location.href })
+    navigator.share({ title:'GMD', text:'Carte de visite numérique', url:window.location.href })
       .catch(()=>{});
   } else {
     alert("Votre navigateur ne prend pas en charge la fonction de partage.");
